@@ -1,5 +1,5 @@
 ## Crear servidorcito
-Desmenuzando esto:
+No ficheiro **server.js** tecleo
 
 ```
 var http = require("http");
@@ -10,6 +10,7 @@ http.createServer(function(request, response) {
   response.end();
 }).listen(8888);
 ```
+Desmenuzando esto:
 
 ### Código mínimo explicado paso a paso:
 
