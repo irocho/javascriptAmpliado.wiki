@@ -1,4 +1,16 @@
 ## Crear servidorcito
+Desmenuzando esto:
+
+```
+var http = require("http");
+
+http.createServer(function(request, response) {
+  response.writeHead(200, {"Content-Type": "text/html"});
+  response.write("Hola Mundo");
+  response.end();
+}).listen(8888);
+```
+
 ### Código mínimo explicado paso a paso:
 
 Empregamos o módulo `http`
@@ -18,12 +30,43 @@ Estupendo, esto crea un servidor, escoita no porto indicado e non fai máis.
 ### Servidor cunha única páxina que saúda
 Precisamos crear unha función que mostre o saúdo cada vez que o solicitemos
 ```
-function onRequest(request, response) {
-  response.writeHead(200, {"Content-Type": "text/html"});
-  response.write("Boas tardes");
-  response.end();
+function onRequest(request, resposta) {
+  resposta.writeHead(200, {"Content-Type": "text/html"});
+  resposta.write("<h1>Boas tardes</h1>");
+  resposta.end();
 }
 ```
+Esto vai do seguinte: pasamos dous parámetros que son obxectos, empregaremos os métodos dispoñibles.Neste caso śo empregamos o obxecto `resposta` con:
+*  método `writeHead()` envía o estatus 200 e a información sobre o tipo de contido (MIME).
+* o método `write` indica o que vai a escribir na páxina web (en html).
+* e rematamos co método `end()`
+
+Outro día empregaremos o obxecto `request` que ten que ver coas condicións da petición que facemos.
+
+
+Imos chamar a esta función cando creamos o servidor, e xa  aproveitamos para indicar o porto:
+
+`http.createServer(onRequest).listen(8888);`
+
+### Usando funcións anónimas
+Javascript permite que pasemos funcións de golpe, sen ter que crealas co seu nome: chámanse **funcións anónimas**. Por abreviar... pero complicase un pouco:
+
+```
+var http = require("http");
+
+http.createServer(function(request, response) {
+  response.writeHead(200, {"Content-Type": "text/html"});
+  response.write("Hola Mundo");
+  response.end();
+}).listen(8888);
+```
+### Funciona?
+Executamos o node:
+
+`node server.js`
+
+Visitamos no navegador a páxina web que estamos creando:
+[http://localhost:8888](http://localhost:8888)
 
 
 
