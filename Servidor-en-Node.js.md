@@ -62,7 +62,8 @@ Visitamos no navegador a páxina web que estamos creando:
 ### Variantes
 Outros códigos obtidos aquí e alá:
 * [da páxina web orixinal](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/servidor_web.js)
-*[outro con pequenas variacións](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap2/app.js)
+* [outro con pequenas variacións](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap2/app.js)
+* [algúns outros detalliños](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap4/app_webs.js)
 
 
 
