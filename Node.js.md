@@ -1,16 +1,8 @@
 ## Crear servidorcito
-No ficheiro **server.js** tecleo
 
-```
-var http = require("http");
+Xa temos **node.js** instalado e queremos o noso primeiro servidor que vai mostrar unha páxina web con texto.
 
-http.createServer(function(request, response) {
-  response.writeHead(200, {"Content-Type": "text/html"});
-  response.write("QUe tal?");
-  response.end();
-}).listen(8888);
-```
-Desmenuzando esto:
+O código  está [aquí](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/servidor_simple.js)
 
 ### Código mínimo explicado paso a paso:
 
@@ -28,8 +20,8 @@ indicamos o porto no que queremos escoitar:
 
 Estupendo, esto crea un servidor, escoita no porto indicado e non fai máis.
 
-### Servidor cunha única páxina que saúda
-Precisamos crear unha función que mostre o saúdo cada vez que o solicitemos
+### Servidor cunha única páxina con html
+Precisamos crear unha función que mostre unha páxina cada vez que o solicitemos
 ```
 function onRequest(request, resposta) {
   resposta.writeHead(200, {"Content-Type": "text/html"});
@@ -57,7 +49,7 @@ var http = require("http");
 
 http.createServer(function(request, response) {
   response.writeHead(200, {"Content-Type": "text/html"});
-  response.write("Servidor funcionando");
+  response.write("Hola Mundo");
   response.end();
 }).listen(8888);
 ```
@@ -68,8 +60,6 @@ Executamos o node:
 
 Visitamos no navegador a páxina web que estamos creando:
 [http://localhost:8888](http://localhost:8888)
-
-
 
 
 ***
