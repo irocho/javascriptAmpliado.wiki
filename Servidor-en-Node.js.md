@@ -54,12 +54,19 @@ http.createServer(function(request, response) {
 }).listen(8888);
 ```
 ### Funciona?
-Executamos o node:
+Executamos no node:
 
 `node server.js`
 
 Visitamos no navegador a páxina web que estamos creando:
 [http://localhost:8888](http://localhost:8888)
+
+### Variantes
+Outros códigos obtidos aquí e alá:
+* [da páxina web orixinal](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/servidor_web.js)
+*[outro con pequenas variacións](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap2/app.js)
+
+
 
 
 ***
