@@ -1,3 +1,12 @@
+Para traballar con ficheiros precisamos o módulo  **fs** 
+[Exemplos con ficheiros](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/w3schools/4_arquivos.js)
+As funcións que se usaron son:
+* writeFile()
+* appendFile()
+* open()
+* rename()
+* unlink()
+
 ## Simulando o comando `ls` con node:
 
 ### ls do directorio no que estou
