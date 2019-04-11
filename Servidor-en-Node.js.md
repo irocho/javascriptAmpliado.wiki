@@ -1,8 +1,6 @@
 ## Crear servidorcito
 
-Xa temos **node.js** instalado e queremos o noso primeiro servidor que vai mostrar unha páxina web con texto.
-
-O código  está [aquí](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/servidor_simple.js)
+Xa temos **node.js** instalado e queremos o noso primeiro servidor que vai mostrar unha páxina web con texto.O código  está [aquí](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/servidor_simple.js)
 
 ### Código mínimo explicado paso a paso:
 
