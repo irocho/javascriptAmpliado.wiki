@@ -10,6 +10,7 @@ As funcións que se usaron son:
 * unlink()
 ## Mostrando un ficheiro na páxina web do servidor
 [Ver código aquí](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/w3schools/5_demo_readfile.js)
+
 Este código permite que tras ler un ficheiro o servidor que creamos o mostre no navegador.
 Empregamos a función readFile() á que lle pasamos o nome do ficheiro _proba.txt_ e a función que permite que o servidor mostre o contido do ficheiro.A variable data será onde se almacene o texto
 ```
