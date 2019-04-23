@@ -8,6 +8,9 @@ As funcións que se usaron son:
 * open()
 * rename()
 * unlink()
+## Mostrando un ficheiro en terminal
+
+
 ## Mostrando un ficheiro na páxina web do servidor
 [Ver código aquí](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/w3schools/5_demo_readfile.js)
 
