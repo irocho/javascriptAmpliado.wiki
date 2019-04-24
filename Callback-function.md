@@ -1,4 +1,4 @@
-
+[Ver código](https://github.com/irocho/javascriptAmpliado/blob/master/funci%C3%B3ns/callback.js)
 ```
 var fs = require('fs'); 
 
