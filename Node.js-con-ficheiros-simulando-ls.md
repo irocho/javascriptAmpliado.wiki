@@ -1,0 +1,44 @@
+## Simulando o comando `ls` con node:
+
+### ls do directorio no que estou
+
+[Ver código aquí.](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap2/ls_v1.js)
+
+Cómpre utilizar o módulo **fs** 
+
+`var fs = require('fs');`
+
+e a función `readdirSync()` que fai unha lectura do que atopa no directorio que se lle pasa como parámetro. 
+
+`var files = fs.readdirSync('.')`
+Na variable `files` almacena a lista cos nomes dos ficheiros
+
+O resto é un bucle que vai varrendo e mostrando no terminal
+```
+for (fn in files){
+    console.log(files[fn]);
+}
+```
+### ls do directorio que indica unha variable ou por terminal
+[Ver código aquí.](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap2/ls_v2.js)
+
+Modifico o que ten que ver co directorio no que vou facer `ls`
+En principio vai ser o de traballo
+```
+var dir = '.';
+```
+ou ben o que lle paso coma parámetro polo terminal:
+```
+if (process.argv[2]) dir = process.argv[2];
+```
+Todo o resto quedaría igual. O resultado será:
+```
+var fs = require('fs');
+var dir = '.';
+if (process.argv[2]) dir = process.argv[2];
+var files = fs.readdirSync(dir);
+for (fn in files){
+    console.log(files[fn]);
+}
+```
+
