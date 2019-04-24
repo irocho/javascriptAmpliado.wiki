@@ -8,8 +8,8 @@ As funcións que se usaron son:
 * open()
 * rename()
 * unlink()
-## Mostrar  ficheiros
 
+## Mostrar  ficheiros
 ### Mostrando un ficheiro na páxina web do servidor
 [Ver código aquí](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/w3schools/5_demo_readfile.js)
 
@@ -23,7 +23,19 @@ fs.readFile('proba.txt', function(err, data) {
 res.end();
 }
 ```
+## Fabricar ficheiros
 
+A función writeFile() ten de  primeiro parámetro o nome maila ruta do ficheiro, o segundo será o contido a meter no ficheiro e o terceiro unha función anónima á que se chama asíncronamente xusto cando se remata de crear.
+```
+var ficheiro = require('fs')
+ficheiro.writeFile('./arquivo_fabricado.txt',
+    'akjdsfa',
+    function(error){
+        if(error) console.log(error);
+        else console.log('creouse o arquivo ');
+        }
+);
+```
 ## Simulando o comando `ls` con node:
 
 ### ls do directorio no que estou
