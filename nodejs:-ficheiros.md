@@ -1,6 +1,6 @@
 Para traballar con ficheiros precisamos o módulo  **fs** 
 
-[Exemplos con ficheiros](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/w3schools/4_arquivos.js)
+[Exemplos con ficheiros](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/arquivos)
 
 As funcións que se usaron son:
 * writeFile()
