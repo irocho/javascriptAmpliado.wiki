@@ -11,7 +11,6 @@ As funcións que se usaron son:
 
 ## Mostrar  ficheiros
 ### Mostrando un ficheiro na páxina web do servidor
-[Ver código aquí](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/w3schools/5_demo_readfile.js)
 
 Este código permite que tras ler un ficheiro o servidor que creamos o mostre no navegador.
 
