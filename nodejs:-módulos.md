@@ -3,6 +3,7 @@ Emprégase
 * `exports` para fabricalo
 
 [Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/m%C3%B3dulos)
+
 Creamos un ficheiro ó que chamaremos _modulito.js_
 ```
 exports.agora = function () {
