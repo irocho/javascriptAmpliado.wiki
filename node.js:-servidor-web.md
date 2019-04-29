@@ -1,6 +1,8 @@
 ## Crear servidorcito
 
-Xa temos **node.js** instalado e queremos o noso primeiro servidor que vai mostrar unha páxina web con texto.O código  está [aquí](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/servidor_simple.js)
+[Ver códigos](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/servidores)
+
+Xa temos **node.js** instalado e queremos o noso primeiro servidor que vai mostrar unha páxina web con texto.
 
 ### Código mínimo explicado paso a paso:
 
@@ -34,7 +36,6 @@ Esto vai do seguinte: pasamos dous parámetros que son obxectos, empregaremos os
 
 Outro día empregaremos o obxecto `request` que ten que ver coas condicións da petición que facemos.
 
-
 Imos chamar a esta función cando creamos o servidor, e xa  aproveitamos para indicar o porto:
 
 `http.createServer(onRequest).listen(8888);`
@@ -58,15 +59,6 @@ Executamos no node:
 
 Visitamos no navegador a páxina web que estamos creando:
 [http://localhost:8888](http://localhost:8888)
-
-### Variantes
-Outros códigos obtidos aquí e alá:
-* [da páxina web orixinal](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/servidor_web.js)
-* [outro con pequenas variacións](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap2/app.js)
-* [algúns outros detalliños](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap4/app_webs.js)
-
-
-
 
 ***
 Recursos que vou atopando:
