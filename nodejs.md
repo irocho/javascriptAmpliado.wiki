@@ -3,6 +3,28 @@ e algo así como
 ```
 console.log('Boas')
 ```
+Montando un servidor rapidito:
+```
+var http = require('http');
+
+var servidor = http.createServer();
+
+servidor.on('request', function (req, res) {
+    res.writeHead(200, {'Content-Type': 'text/plain'});
+    res.end('Boas dende a segunda versión\n');
+    }
+);
+servidor.listen(8888);
+console.log('Servidor rulando en http://localhost:8888');
+```
+
+
+
+
+
+
+
+
 ***
 # Recursos
 * [Presentación node.js](https://www.um.es/docencia/barzana/DAWEB/2017-18/daweb-NodeJS.pdf)
