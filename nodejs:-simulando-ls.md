@@ -2,7 +2,7 @@
 
 ### ls do directorio no que estou
 
-[Ver código aquí.](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap2/ls_v1.js)
+[Ver código aquí.](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/arquivos/ls_v1.js)
 
 Cómpre utilizar o módulo **fs** 
 
@@ -20,7 +20,7 @@ for (fn in files){
 }
 ```
 ### ls do directorio que indica unha variable ou por terminal
-[Ver código aquí.](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/cap2/ls_v2.js)
+[Ver código aquí.](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/arquivos/ls_v2.js)
 
 Modifico o que ten que ver co directorio no que vou facer `ls`
 En principio vai ser o de traballo
