@@ -20,7 +20,4 @@ evento.on('berro', myEventHandler);
 Empregamos o método emit() para lanzar o evento:
 ```
 evento.emit('berro');
-
 ```
-
-
