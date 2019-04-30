@@ -1,3 +1,4 @@
+[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/eventos)
 Importamos un módulo novo chamado **events**:
 ```
 var ev = require('events');
