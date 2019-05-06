@@ -22,3 +22,4 @@ console.log('Servidor rulando en http://localhost:8888');
 * https://www.airpair.com/javascript/node-js-tutorial
 * https://www.tutorialsteacher.com/nodejs/
 * [Sinxelo con Express](https://pablomonteserin.com/curso/nodejs/)
+* http://nicholasjohnson.com/node/course/exercises/
