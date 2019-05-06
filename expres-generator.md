@@ -2,7 +2,7 @@ Para montar o esquelete:
 
 `npm install express-generator -g`
 
-fabrico carpeta e nela `express` e xusto despois` npm install` por se acaso.
+fabrico carpeta, entro e no terminal `express` e xusto despois` npm install` por se acaso.
 
 ## Proxecto **locallibrary**
 [Saqueino de aquí](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/skeleton_website)
