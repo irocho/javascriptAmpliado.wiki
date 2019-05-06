@@ -1,4 +1,4 @@
-### arquivos estáticos
+### Arquivos estáticos
 https://expressjs.com/en/starter/static-files.html
 [Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/estaticos)
 [Obtido de aquí:](https://www.tutorialsteacher.com/nodejs/serving-static-files-in-nodejs)
