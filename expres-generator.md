@@ -11,7 +11,9 @@ fabrico carpeta, entro e no terminal `express` e xusto despois` npm install` por
 
 ` npm install` 
 
-`DEBUG=express-locallibrary-tutorial:* npm start`
+`DEBUG=express-locallibrary-tutorial:* `
+
+`npm start`
 
 Para ver no navegador en localhost:3000
 ### arquivos estáticos
