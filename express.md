@@ -2,6 +2,7 @@
  npm install express
 ```
 ## Estructura de directorios
+[Obtido de aquí.](https://codeforgeek.com/express-nodejs-tutorial/)
 * _package.json_: lista de dependencias: os módulos que precisamos importar para que funcione todo. Cómpre facer `npm install` para que **npm** faga o traballo. Exemplo mínimo:
 ```
 {
@@ -11,7 +12,6 @@
   {
     "express": "~4.0.0",
     "ejs": "~1.0.0"
-
   }
 }
 ```
@@ -46,7 +46,7 @@ module.exports = function(app)
 ```
 En modo debuxiño a cousa queda:
 ![](https://image.codeforgeek.com/wp-content/uploads/2014/06/30180411/routing-process.png)
-Sentímonos na obriga de crear eses _index.html_ e_ about.html_ e imos metelos nunha carpeta chamada _view/_
+Sentímonos na obriga de crear eses _index.html_ e _about.html_ e imos metelos nunha carpeta chamada _views/_
 
 Queda avisar a app.js que temos todas estas novidades e que desfrute delas:
 ```
@@ -63,9 +63,3 @@ console.log("Express is running on port 3000");
 });
 ```
 NOTA: **ejs** é unha especie de html ampliado para mostrar os .html
-
-
-
-
-
-
