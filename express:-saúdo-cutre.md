@@ -1,6 +1,3 @@
-```
- npm install express
-```
 [Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express)
 
 Saúdo nunha web:
