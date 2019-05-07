@@ -3,6 +3,7 @@
 ```
 ## Estructura de directorios
 [Obtido de aquí.](https://codeforgeek.com/express-nodejs-tutorial/)
+[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/minimo)
 * _package.json_: lista de dependencias: os módulos que precisamos importar para que funcione todo. Cómpre facer `npm install` para que **npm** faga o traballo. Exemplo mínimo:
 ```
 {
