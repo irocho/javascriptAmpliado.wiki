@@ -17,7 +17,7 @@ console.log('Probar localhost:5000/tortilla.jpg');
 ```
 Permite organizar as carpetas para poder facer algo tipo _localhost:5000/tortilla.png_ sen ter que indicar rutas absolutas
 
-[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/rutas/dentro)
+[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/simple)
 
 ***
 # Recursos
