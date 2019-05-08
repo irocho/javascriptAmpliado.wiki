@@ -4,7 +4,7 @@
 ## Estructura de directorios
 [Obtido de aquí.](https://codeforgeek.com/express-nodejs-tutorial/)
 
-[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/minimo)
+
 
 Un proxecto en **express** precisa ter os seguintes elementos:
 
@@ -20,6 +20,8 @@ Un proxecto en **express** precisa ter os seguintes elementos:
   }
 }
 ```
+NOTA: **ejs** é unha especie de html ampliado para mostrar os .html
+
 * _app.js_:onde vai a chicha do servidor **express**. Menos ca esto ná de ná:
 ```
 var express    =    require('express');
@@ -67,4 +69,4 @@ var server     =    app.listen(3000,function(){
 console.log("Express is running on port 3000");
 });
 ```
-NOTA: **ejs** é unha especie de html ampliado para mostrar os .html
+[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/minimo)
