@@ -1,6 +1,6 @@
 ### Arquivos estáticos
 https://expressjs.com/en/starter/static-files.html
-[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/estaticos)
+
 [Obtido de aquí:](https://www.tutorialsteacher.com/nodejs/serving-static-files-in-nodejs)
 ```
 var express = require('express');
@@ -17,3 +17,5 @@ Permite organizar as carpetas para poder facer algo tipo _localhost:5000/foto/to
 
 * `express.static()` method specifies the folder from which to serve all static resources. 
 * `app.use()` method mounts the middleware `express.static()` for every request.
+
+[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/estaticos)
