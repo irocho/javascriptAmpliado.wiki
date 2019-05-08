@@ -17,3 +17,5 @@ Permite organizar as carpetas para poder facer algo tipo _localhost:5000/foto/to
 
 * `express.static()` method specifies the folder from which to serve all static resources. 
 * `app.use()` method mounts the middleware `express.static()` for every request.
+
+[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/nodejs/express/rutas/dentro)
