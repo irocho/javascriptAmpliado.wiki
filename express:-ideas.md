@@ -11,3 +11,5 @@ Middleware operates in the middle space between the reception of an HTTP request
 and its dispatch to a request handler function.
 
 Routers assist with routing incoming HTTP requests to handler functions.
+
+Routing is a mechanism to handle the request coming from client, finding out what is a request, processing the request and sending a response to client back.
