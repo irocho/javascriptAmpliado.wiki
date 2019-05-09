@@ -2,7 +2,7 @@ Un módulo contén as diferentes partes dunha aplicación. Úsase empregando a f
 
 Un controlador é un obxecto definido coa directiva `ng-controller` á que se lle asigna un nome. Permite enlazar os datos.
 
-Angular invoca ó controlador cun obxecto chamado **$scope**.
+Angular invoca ó controlador cun obxecto chamado **$scope**. Compártennno o controlador maila vista
 
 [Analizamos este código](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/controlador.html) para comprobar que temos dous bloques:
 * `<div>`
