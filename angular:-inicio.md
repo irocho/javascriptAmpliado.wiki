@@ -4,6 +4,8 @@
 
 Comezamos cunha simple páxina web na que chamamos nunha etiqueta a angular:
 
+`<script src="angular.js"></script>`
+
 ` <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.6.9/angular.min.js"></script> `
 
 No corpo da páxina definimos un bloque coa **directiva** `<div ng-app="">` para indicar onde comeza a aplicación.
