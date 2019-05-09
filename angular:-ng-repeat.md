@@ -1,5 +1,7 @@
 Directiva que nos permite varrer un array.
+
 [Obtido de aquí.](https://www.w3schools.com/angular/angular_directives.asp)
+
 [Ver código](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/array.html)
 
 O que faremos é meter os valores empregando a directiva `ng-init` e despois dentro dunha lista dicirlle que lea os valores en bucle usando `ng-repeat`
