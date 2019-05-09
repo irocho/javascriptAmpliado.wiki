@@ -1,0 +1,28 @@
+Un módulo contén as diferentes partes dunha aplicación. Úsase empregando a función _angular.module()_
+
+Un controlador é un obxecto definido coa directiva `ng-controller` á que se lle asigna un nome. Permite enlazar os datos.
+
+Angular invoca ó controlador cun obxecto chamado **$scope**.
+
+[Analizamos este código](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/controlador.html) para comprobar que temos dous bloques:
+* `<div>`
+* `<script>`
+
+O primeiro bloque é o que vai mostrar a páxina web, como temos unha expresión entre chaves temos que indicar o controlador que imos usar para enlazar o dato.
+```
+<div ng-app="aplicacioncita" ng-controller="controlador">
+     <p> O teu nome : <input type="text" ng-model="nome"></p>
+     <h1>Moi boas, {{nome}}</h1>
+</div>
+```
+Comparando co [exemplo inicial](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/1.html) damos valor ás directivas `ng-app` e tamén `ng-controller`
+
+O script é a parte onde se programa o controlador. O que aporta é a inicialización do valor que se vai mostrar no navegador. 
+```
+<script>
+var app = angular.module('aplicacioncita',[]);
+app.controller('controlador', function($scope){
+    $scope.nome = "Pepe";
+});
+</script>
+``` 
