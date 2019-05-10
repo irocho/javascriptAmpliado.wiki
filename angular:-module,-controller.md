@@ -26,3 +26,4 @@ app.controller('controlador', function($scope){
 });
 </script>
 ``` 
+[Ver código](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/controlador.html)
