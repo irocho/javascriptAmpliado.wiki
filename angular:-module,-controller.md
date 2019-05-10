@@ -1,6 +1,6 @@
-Un módulo contén as diferentes partes dunha aplicación. Úsase empregando a función _angular.module()_
+Un **módulo** contén as diferentes partes dunha aplicación. Úsase empregando a función _angular.module()_
 
-Un controlador é un obxecto definido coa directiva `ng-controller` á que se lle asigna un nome. Permite enlazar os datos.
+Un **controlador** é un obxecto definido coa directiva `ng-controller` á que se lle asigna un nome. Permite enlazar os datos entre o modelo e a vista.
 
 Angular invoca ó controlador cun obxecto chamado **$scope**. Compártennno o controlador maila vista
 
