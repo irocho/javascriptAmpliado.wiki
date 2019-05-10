@@ -20,7 +20,7 @@ Un proxecto en **express** precisa ter os seguintes elementos:
   }
 }
 ```
-NOTA: **ejs** é unha especie de html ampliado para mostrar os .html
+NOTA: **ejs** é unha especie de html ampliado.
 
 * _app.js_:onde vai a chicha do servidor **express**. Menos ca esto ná de ná:
 ```
