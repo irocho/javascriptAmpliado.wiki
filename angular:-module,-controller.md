@@ -29,3 +29,5 @@ app.controller('controlador', function($scope){
 Vaise chamar **aplicacioncita** e o segundo parámetro é un array baleiro que algún día se usará para a inxección de código.
 
 [Ver código](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/controlador.html)
+
+Podemos organizar co código en ficheiros e que nun estea a vista e noutro o controlador.
