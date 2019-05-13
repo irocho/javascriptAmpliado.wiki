@@ -28,6 +28,7 @@ app.controller('controlador', function($scope){
 ``` 
 Vaise chamar **aplicacioncita** e o segundo parámetro é un array baleiro que algún día se usará para a inxección de código.
 
-[Ver código](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/controlador.html)
+[Ver código sinxelo](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/controlador.html)
 
 [Outro chisquiño máis complexo](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/coresFormas.html)
+[Obtido de aquí.](http://www.learn-angular.org/#!/lessons/two-way-bindings)
