@@ -30,4 +30,4 @@ Vaise chamar **aplicacioncita** e o segundo parámetro é un array baleiro que a
 
 [Ver código](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/controlador.html)
 
-Podemos organizar co código en ficheiros e que nun estea a vista e noutro o controlador.
+[Outro chisquiño máis complexo](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/coresFormas.html)
