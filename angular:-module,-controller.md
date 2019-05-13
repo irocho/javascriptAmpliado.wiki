@@ -30,5 +30,5 @@ Vaise chamar **aplicacioncita** e o segundo parámetro é un array baleiro que a
 
 [Ver código sinxelo](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/controlador.html)
 
-[Outro chisquiño máis complexo](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/coresFormas.html)
+[Outro chisquiño máis complexo.](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/coresFormas.html)
 [Obtido de aquí.](http://www.learn-angular.org/#!/lessons/two-way-bindings)
