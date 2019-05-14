@@ -32,3 +32,8 @@ Vaise chamar **aplicacioncita** e o segundo parámetro é un array baleiro que a
 
 [Outro chisquiño máis complexo.](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/coresFormas.html)
 [Obtido de aquí.](http://www.learn-angular.org/#!/lessons/two-way-bindings)
+
+Existe a opción de ter o controlador noutro ficheiro e facer a chamada dende o _.html_:
+
+[Ver código](https://github.com/irocho/javascriptAmpliado/tree/master/angularjs/calculadora)
+
