@@ -6,3 +6,5 @@
 ```
 
 [Ver código](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/pensamentos.html)
+
+[Outro con pequenas variacións](https://github.com/irocho/javascriptAmpliado/blob/master/angularjs/premerClic.html)
