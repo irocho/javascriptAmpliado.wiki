@@ -4,6 +4,7 @@ e algo así como
 console.log('Boas')
 ```
 Montando un servidor rapidito:
+**servidor.js**
 ```
 var http = require('http');
 
@@ -16,6 +17,16 @@ servidor.on('request', function (req, res) {
 ).listen(8888);
 console.log('Servidor rulando en http://localhost:8888');
 ```
+Executar con 
+```
+node servidor.js
+```
+Visualizar no navegador con:
+```
+http://localhost:8888
+```
+[Ver código](https://github.com/irocho/javascriptAmpliado/blob/master/nodejs/servidores/servidor_simple.js)
+
 ***
 # Recursos
 * [Presentación node.js](https://www.um.es/docencia/barzana/DAWEB/2017-18/daweb-NodeJS.pdf)
