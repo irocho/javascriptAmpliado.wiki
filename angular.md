@@ -1,8 +1,9 @@
 # Cursiños 
-* usando [Stackblitz.com](https://stackblitz.com)
-https://ng-girls-colombia.gitbook.io/workshop/
 
-https://github.com/jdjuan/your-first-angular-application
+* [Stackblitz.com](https://stackblitz.com)
+* https://ng-girls-colombia.gitbook.io/workshop/
+
+* https://github.com/jdjuan/your-first-angular-application
 
 # Publicar
 https://scotch.io/tutorials/deploying-an-angular-app-to-netlify
