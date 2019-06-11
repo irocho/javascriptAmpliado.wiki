@@ -1,0 +1,1 @@
+`ng new proxectito` xa crea a carpeta co chorrón de contido
